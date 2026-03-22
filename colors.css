@@ -1,3 +1,6 @@
+/*
+Esto se hace para no tener que poner el código de cada color en cada parte del código
+*/
 :root {
     --sage: #BDC696;
     --charcoal: #3E505B;
