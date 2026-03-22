@@ -6,11 +6,16 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Outfit', sans-serif;
     background-color: var(--icy);
     color: var(--charcoal);
     line-height: 1.6;
+    min-height: 100vh;
 }
 
 .grid {
@@ -20,12 +25,18 @@ body {
         "nav nav nav"
         "aside1 article aside2"
         "footer footer footer";
-    grid-template-columns: 250px 1fr 250px;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-columns: 220px 1fr 220px;
     gap: 20px;
     max-width: 1200px;
     margin: 0 auto;
     padding: 40px 20px;
+    min-height: 100vh;
 }
+
+/*=========================
+          HEADER
+==========================*/
 
 header {
     grid-area: header;
@@ -54,6 +65,10 @@ header img {
     background-color: var(--sage);
 }
 
+/*=========================
+           NAV
+==========================*/
+
 nav {
     grid-area: nav;
     background-color: var(--bg-light);
@@ -64,16 +79,39 @@ nav {
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
 }
 
+nav a {
+    text-decoration: none;
+    color: var(--charcoal);
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--icy);
+    color: var(--mahogany);
+}
+
+/*=========================
+         ASIDE/ARTICLE
+==========================*/
+
 aside, article {
-    padding: 2rem;
+    padding: 2.5rem 2rem;
     border-radius: 15px;
     background-color: var(--bg-light);
     box-shadow: 0 4px 20px rgba(0,0,0,0.05);
 }
 
+/*=========================
+          ARTICLE
+==========================*/
+
 article {
     grid-area: article;
     border-top: 5px solid var(--red);
+    min-height: 400px;
 }
 
 article p {
@@ -81,10 +119,13 @@ article p {
     font-size: 1.1rem;
 }
 
+/*=========================
+           ASIDE
+==========================*/
+
 aside {
     grid-area: aside1;
     font-size: 0.9rem;
-    height: fit-content;
 }
 
 aside.lado {
@@ -92,6 +133,38 @@ aside.lado {
     background-color: var(--sage);
     color: var(--mahogany);
 }
+
+aside h3 {
+    margin-bottom: 1rem;
+    color: var(--mahogany);
+    border-left: 4px solid var(--red);
+    padding-left: 10px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+aside ul li:hover {
+    color: var(--red);
+}
+
+aside ul li a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/*=========================
+           FOOTER
+==========================*/
 
 footer {
     grid-area: footer;
@@ -111,22 +184,41 @@ footer div {
     font-weight: 300;
 }
 
-nav a {
-    text-decoration: none;
-    color: var(--charcoal);
-    font-weight: 600;
-    padding: 8px 16px;
-    border-radius: 8px;
-    transition: all 0.3s ease;
-}
 /*
-Para cuando le pase por encima 
-el cursor al nav y me pare sobre un link este se comporte de otra manera
+Este hace que cuando se seleccione un filtro, 
+este se comporte de otra manera
 */
-nav a:hover {
+.filter-active {
     background-color: var(--icy);
     color: var(--mahogany);
+    font-weight: 600;
+    padding-left: 10px;
+    border-left: 3px solid var(--red);
 }
+
+/*
+Este hace que el enlace del repositorio se vea de otra manera
+*/
+
+.repo-link {
+    display: inline-block;
+    color: var(--red);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+    margin-top: auto;
+    padding-top: 10px;
+    padding-left: 10px;
+    border-left: 3px solid var(--red);
+}
+
+.repo-link:hover {
+    color: var(--mahogany);
+}
+
+/*
+Este hace que el boton se vea de otra manera
+*/
 
 .btn {
     display: inline-block;
@@ -154,33 +246,35 @@ nav a:hover {
     margin-bottom: 0.5rem;
 }
 
-aside h3 {
-    margin-bottom: 1rem;
+
+article section {
+    margin: 1.5rem 0;
+}
+
+article section h3 {
     color: var(--mahogany);
+    margin-bottom: 0.5rem;
     border-left: 4px solid var(--red);
     padding-left: 10px;
 }
 
-aside ul {
-    list-style: none;
-}
-
-aside ul li {
-    padding: 8px 0;
-    border-bottom: 1px solid rgba(0,0,0,0.05);
-    cursor: pointer;
-    transition: color 0.2s ease;
-}
-
-aside ul li:hover {
-    color: var(--red);
-}
-
+/*
+Este hace que la linea horizontal divisora se vea de otra manera
+*/
 hr {
     margin: 1.5rem 0;
     border: 0;
     border-top: 1px solid rgba(0,0,0,0.1);
 }
+
+/*
+Imagen
+*/
+img:hover {
+    transform: scale(2.2);
+    transition: transform 0.2s ease; /*crea una transicion suave al hacer hover*/
+}
+
 
 /* Form Styles */
 .form-group {
@@ -223,6 +317,8 @@ hr {
     border: 1px solid var(--icy);
     border-radius: 15px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card:hover {
@@ -236,7 +332,9 @@ hr {
     margin-bottom: 10px;
 }
 
-/* Responsividad */
+/*
+Este hace que la pagina se vea de otra manera en dispositivos moviles
+*/
 @media (max-width: 992px) {
     .grid {
         grid-template-areas: 

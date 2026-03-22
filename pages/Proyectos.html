@@ -1,68 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Proyectos | Miguel Ángel</title>
-    <link rel="stylesheet" href="../colors.css">
-    <link rel="stylesheet" href="../grid.css">
-</head>
-<body>
+    <link rel="stylesheet" href="../colors.css" />
+    <link rel="stylesheet" href="../grid.css" />
+  </head>
+  <body>
     <div class="grid">
-        <header>
-            <h1>Miguel Ángel</h1>
-            <img src="../images/mejejejeje.jpg" alt="Foto de Perfil">
-        </header>
-        
-        <nav>
-            <a href="./index.html">Inicio</a>
-            <a href="./SobreMi.html">Sobre mí</a>
-            <a href="./Proyectos.html">Proyectos</a>
-            <a href="./Contacto.html">Contacto</a>
-        </nav>
+      <header>
+        <h1>Miguel Ángel</h1>
+        <img src="../images/mejejejeje.jpg" alt="Foto de Perfil" />
+      </header>
 
-        <aside>
-            <h3>Filtros</h3>
-            <ul>
-                <li>Todos</li>
-                <li>Frontend</li>
-                <li>Backend</li>
-                <li>UI/UX</li>
-            </ul>
-        </aside>
+      <nav>
+        <a href="./index.html">Inicio</a>
+        <a href="./SobreMi.html">Sobre mí</a>
+        <a href="./Proyectos.html">Proyectos</a>
+        <a href="./Contacto.html">Contacto</a>
+      </nav>
 
-        <article>
-            <h2>Mis Proyectos</h2>
-            <p class="date">Actualizado el 19 de Marzo, 2026</p>
-            <p>Aquí puedes encontrar una selección de mis trabajos más recientes en el desarrollo web. Me enfoco en crear experiencias limpias y eficientes.</p>
-            <div class="project-grid">
-                <div class="project-card">
-                    <h4>Proyecto 1: Módulo de museo</h4>
-                    <p>Modulo de museo para el Parque del Café sobre la arquitectura  de la cultura cafetera.</p>
-                    <p>Tecnologias usadas: HTML, CSS, JavaScript.</p>
-                    <a href="https://github.com/Miguelangelo5027/Dashboard">ir a repo de github</a>
-                </div>
-                <div class="project-card">
-                    <h4>Proyecto 2: Dashboard</h4>
-                    <p>Panel de administración reactivo.</p>
-                    <a href="https://github.com/Miguelangelo5027/Dashboard">ir a repo de github</a>
-                </div>
-            </div>
-        </article>
+      <aside>
+        <h3>Filtros</h3>
+        <ul>
+          <li data-filter="Todos" class="filter-active">Todos</li>
+          <li data-filter="Frontend">Frontend</li>
+          <li data-filter="Backend">Backend</li>
+          <li data-filter="Apps Móviles">Apps Móviles</li>
+        </ul>
+      </aside>
 
-        <aside class="lado">
-            <h3>Tecnologías</h3>
-            <p>JavaScript, React, Node.js, CSS Grid.</p>
-            <hr>
-            <h3>Próximamente</h3>
-            <p>Integración de APIs de IA.</p>
-        </aside>
+      <article>
+        <h2>Mis Proyectos</h2>
+        <p class="date">Actualizado el 19 de Marzo, 2026</p>
+        <p>
+          Aquí puedes encontrar una selección de mis trabajos más recientes
+          realizados durante mi carrera universitaria. Me enfoco en crear
+          experiencias limpias y eficientes.
+        </p>
+        <div class="project-grid">
+          <div class="project-card" data-category="Frontend">
+            <h4>Proyecto 1: Módulo de museo</h4>
+            <p>
+              Modulo de museo para el Parque del Café sobre la arquitectura de
+              la cultura cafetera.
+            </p>
+            <p>Tecnologias usadas: HTML, CSS, JavaScript.</p>
+            <a
+              class="repo-link"
+              href="https://github.com/Miguelangelo5027/ModuloArquitecturaParkCafe"
+              >ir a repo de github</a
+            >
+          </div>
+          <div class="project-card" data-category="Apps Móviles">
+            <h4>Proyecto 2: Calculadora de IMC para Android</h4>
+            <p>Calculadora de IMC realizada en Android Studio con Kotlin.</p>
+            <a
+              class="repo-link"
+              href="https://github.com/Miguelangelo5027/CalculadoraIMC"
+              >ir a repo de github</a
+            >
+          </div>
+          <div class="project-card" data-category="Apps Móviles">
+            <h4>Proyecto 3: Calculadora de edad</h4>
+            <p>
+              Calculadora de edad realizada en Kotlin para Android creada en
+              Adroid Studio.
+            </p>
+            <a
+              class="repo-link"
+              href="https://github.com/Miguelangelo5027/CalculadoraDEdad"
+              >ir a repo de github</a
+            >
+          </div>
+          <div class="project-card" data-category="Apps Móviles">
+            <h4>Proyecto 4: QZ-FitZone</h4>
+            <p>
+              Es el proyecto en el que trabajo actualmente con los integrantes
+              de QZ, es una aplicación para un sistema de gestión de gimnasio
+              desarrollada en Android Studio con Kotlin.
+            </p>
+            <a
+              class="repo-link"
+              href="https://github.com/Quantum-Zon3/QuantumFitZone/tree/feature/userProfile"
+              >ir a repo de github</a
+            >
+          </div>
+          <div class="project-card" data-category="Backend">
+            <h4>Proyecto 5: QZ-WorkHub-Backend</h4>
+            <p>
+              Este es un proyecto para gestiones de espacios de trabajo
+              realizado en conjunto con los integrantes de QZ para el espacio
+              académico de Apps Empresariales.
+            </p>
+            <a
+              class="repo-link"
+              href="https://github.com/Quantum-Zon3/QZ-WorkHub-Backend"
+              >ir a repo de github</a
+            >
+          </div>
+          <div class="project-card" data-category="Backend">
+            <h4>Proyecto 6: Quantum-Zone-Backend</h4>
+            <p>
+              Este es el primer proyecto desarrollado con Spring Boot, es un
+              proyecto para un sistema de gestión de una sala de videojuegos fue
+              desarrollado enteramente en Java, y en grupo con los integrantes
+              de QZ.
+            </p>
+            <a
+              class="repo-link"
+              href="https://github.com/Quantum-Zon3/Quantum-Zone-Backend"
+              >ir a repo de github</a
+            >
+          </div>
+        </div>
+      </article>
 
-        <footer>
-            <div>&copy; 2026 Miguel Ángel</div>
-            <div>Hecho con ❤️ para la Universidad</div>
-            <div>Sígueme en redes sociales</div>
-        </footer>
+      <aside class="lado">
+        <h3>Tecnologías</h3>
+        <p>
+          Kotlin, Java, Spring Boot, HTML, CSS, JavaScript, SQL, AWT, Android
+          Studio, Git, GitHub, Figma.
+        </p>
+        <hr />
+        <h3>Próximamente</h3>
+        <p>Integración de APIs de IA.</p>
+      </aside>
+
+      <footer>
+        <div>&copy; 2026 Miguel Ángel</div>
+        <div>Hecho con ❤️ para la Universidad</div>
+        <div>Sígueme en redes sociales</div>
+      </footer>
     </div>
-</body>
+
+    <script>
+      // Seleccionar todos los botones de filtro y las tarjetas de proyecto
+      const filtros = document.querySelectorAll("[data-filter]");
+      const tarjetas = document.querySelectorAll(".project-card");
+
+      filtros.forEach((filtro) => {
+        filtro.addEventListener("click", () => {
+          // Quitar la clase activa de todos los filtros
+          filtros.forEach((f) => f.classList.remove("filter-active"));
+          // Agregar la clase activa al filtro clickeado
+          filtro.classList.add("filter-active");
+
+          const categoria = filtro.getAttribute("data-filter");
+
+          tarjetas.forEach((tarjeta) => {
+            if (
+              categoria === "Todos" ||
+              tarjeta.getAttribute("data-category") === categoria
+            ) {
+              tarjeta.style.display = "";
+            } else {
+              tarjeta.style.display = "none";
+            }
+          });
+        });
+      });
+    </script>
+  </body>
 </html>
